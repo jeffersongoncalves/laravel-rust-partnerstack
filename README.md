@@ -2,6 +2,10 @@
 
 # Laravel Rust PartnerStack
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-partnerstack?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-partnerstack/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-partnerstack/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-partnerstack/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-partnerstack?style=flat-square)](LICENSE.md)
+
 [PartnerStack](https://partnerstack.com) v2 API client for [Laravel for Rust](https://laravel.com/rust): partnerships, customers, transactions, deals, actions, rewards, leads, groups and webhooks. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-partnerstack](https://github.com/jeffersongoncalves/laravel-partnerstack).
