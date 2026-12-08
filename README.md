@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-partnerstack](https://github.com/jeffer
 
 ```toml
 [dependencies]
-laravel-rust-partnerstack = { git = "https://github.com/jeffersongoncalves/laravel-rust-partnerstack" }
+laravel-rust-partnerstack = "0.2"
 ```
 
 ```rust
